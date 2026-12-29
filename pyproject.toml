@@ -1,0 +1,21 @@
+[project]
+name = "agent-lab"
+version = "1.0.0"
+description = "Motopp module G3: agentic AI with guardrails (starter kit v1.0)"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["agent", "ai_code"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

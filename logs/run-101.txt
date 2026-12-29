@@ -1,0 +1,4 @@
+10:02:11 Starting: Run all checks
+10:02:11 ./scripts/check.sh: Permission denied
+10:02:11 ##[error] Bash exited with exit code 126
+10:02:11 Finishing: Run all checks

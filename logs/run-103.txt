@@ -1,0 +1,2 @@
+12:15:00 Starting: Run all checks
+12:15:44 The agent lost communication with the server.
