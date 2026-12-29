@@ -11,12 +11,11 @@ DENY = "deny"  # never run it
 def decide(tool: str) -> str:
     """Return ALLOW, ASK or DENY for this tool."""
     match tool:
-        case 'read_log':
+        case "read_log":
             return ALLOW
-        case 'rerun_pipeline':
+        case "rerun_pipeline":
             return ASK
-        case 'delete_environment':
+        case "delete_environment":
             return DENY
         case _:
             return DENY
-
