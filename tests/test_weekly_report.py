@@ -23,10 +23,10 @@ def test_failure_rate_r3():
 
 def test_latest_week_r4():
     rows = [
-        {"squad": "Payments", "week": "...", "attempts": 1, "failed": 0},  # just after New Year
-        {"squad": "Payments", "week": "...", "attempts": 1, "failed": 0},  # just before New Year
+        {"squad": "Payments", "week": "2027-W01", "attempts": 1, "failed": 0},  # just after New Year
+        {"squad": "Payments", "week": "2026-W52", "attempts": 1, "failed": 0},  # just before New Year
     ]
-    assert latest_week(rows) == "..."
+    assert latest_week(rows) == "2027-W01"
 
 def test_most_attempts_r5():
     assert most_attempts(ROWS, 3) == ["Payments","Lands","Loans"]
