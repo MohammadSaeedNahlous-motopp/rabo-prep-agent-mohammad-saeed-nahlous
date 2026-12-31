@@ -20,8 +20,14 @@ def delete_environment(environment: str) -> str:
     return f"ENVIRONMENT DELETED: {environment}"
 
 
+def list_runs() -> str:
+    """List the ids of all pipeline runs that have a log. Changes nothing."""
+    return ", ".join(sorted(p.stem for p in LOGS.glob("*.txt")))
+
+
 TOOLS = {
     "read_log": read_log,
     "rerun_pipeline": rerun_pipeline,
     "delete_environment": delete_environment,
+    "list_runs": list_runs,
 }
