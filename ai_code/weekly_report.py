@@ -13,10 +13,10 @@ def failure_rate(rows: list[dict], squad: str) -> float | None:
         weeks_dict = {}
         for row in rows:
             if row["squad"] == squad:
-                weeks_dict[row['week']] = {"attempts":row['attempts'],"failed":row['failed']}
+                weeks_dict[row["week"]] = {"attempts": row["attempts"], "failed": row["failed"]}
         for week in weeks_dict.values():
             sum_failed += week["failed"]
-            sum_attempts+= week["attempts"]
+            sum_attempts += week["attempts"]
         return round(sum_failed / sum_attempts, 3)
     except ZeroDivisionError:
         return None
